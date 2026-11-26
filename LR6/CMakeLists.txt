@@ -16,6 +16,8 @@ add_library(lr6_core STATIC
     src/common/timing.c
     src/common/message.c
     src/common/hook.c
+    src/platform/timer.c
+    src/platform/message_queue.c
 )
 
 target_include_directories(lr6_core PUBLIC include)
