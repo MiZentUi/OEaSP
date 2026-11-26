@@ -16,6 +16,7 @@ add_library(lr6_core STATIC
     src/common/timing.c
     src/common/message.c
     src/common/hook.c
+    src/common/stats.c
     src/platform/timer.c
     src/platform/message_queue.c
 )
@@ -30,7 +31,7 @@ target_compile_definitions(lr6_core PUBLIC
 )
 
 enable_testing()
-foreach(test_name hook)
+foreach(test_name hook stats)
     add_executable(test_${test_name} tests/test_${test_name}.c)
     target_link_libraries(test_${test_name} PRIVATE lr6_core)
     add_test(NAME ${test_name} COMMAND test_${test_name})
@@ -39,4 +40,5 @@ endforeach()
 if(CMAKE_C_COMPILER_ID MATCHES "GNU|Clang")
     target_compile_options(lr6_core PRIVATE -Wall -Wextra -Wpedantic)
     target_compile_options(test_hook PRIVATE -Wall -Wextra -Wpedantic)
+    target_compile_options(test_stats PRIVATE -Wall -Wextra -Wpedantic)
 endif()
