@@ -19,6 +19,7 @@ add_library(lr6_core STATIC
     src/common/stats.c
     src/platform/timer.c
     src/platform/message_queue.c
+    src/platform/ui.c
 )
 
 target_include_directories(lr6_core PUBLIC include)
