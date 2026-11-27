@@ -1,0 +1,2 @@
+SUMMARY rate_hz=10 duration_ms=5000.054 bucket_ms=100 total=50 timer=50 x11=0 peak_bucket=1 actual_timer_hz=10.000 dispatch_avg_ms=0.0002 dispatch_max_ms=0.0005 jitter_avg_ms=0.0112 jitter_max_ms=0.0487 render_avg_ms=0.0655 render_max_ms=0.1401 overflow=0 audit=50 check=OK json=/home/mizentui/bsuir/OEaSP/LR6/data/raw/rate10_run3.json
+TYPE Timer 50

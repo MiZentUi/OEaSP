@@ -1,0 +1,7 @@
+[20:52:13.169] APP_START variant=26 student_id=103 seed=10991 rate_hz=10
+[20:52:13.182] HOOK_INSTALL count=2 type=GETMESSAGE_ANALOGUE status=OK
+[20:52:14.189] MONITOR_START rate_hz=10 bucket_ms=100 max_buckets=51
+[20:52:19.189] MONITOR_STOP total=50 timer=50 x11=0 elapsed_ms=5000.081 status=OK
+[20:52:19.189] STATS_SAVE file=/home/mizentui/bsuir/OEaSP/LR6/data/raw/rate10_run2.json status=OK
+[20:52:19.189] STATS_SAVE file=/home/mizentui/bsuir/OEaSP/LR6/data/raw/rate10_run2-buckets.csv status=OK
+[20:52:19.191] APP_STOP status=OK exit_code=0 errors=0

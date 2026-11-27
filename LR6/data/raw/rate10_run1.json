@@ -1,0 +1,34 @@
+{
+  "variant": 26,
+  "student_id": 103,
+  "seed": 10991,
+  "rate_hz": 10,
+  "bucket_ms": 100,
+  "elapsed_ms": 5000.098,
+  "started_unix_ms": 1794851528157,
+  "window_title": "LR6 Variant 26 - Window Message Intensity",
+  "total_messages": 50,
+  "timer_messages": 50,
+  "x11_messages": 0,
+  "bucket_overflow": 0,
+  "peak_bucket": 1,
+  "peak_bucket_index": 1,
+  "type_counts": {
+    "Timer": 50
+  },
+  "bucket_totals": [0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1],
+  "bucket_types": {
+    "Timer": [0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+  },
+  "dispatch_count": 50,
+  "dispatch_avg_ms": 0.0005,
+  "dispatch_max_ms": 0.0010,
+  "jitter_count": 49,
+  "jitter_avg_ms": 0.0158,
+  "jitter_max_ms": 0.0592,
+  "render_count": 31,
+  "render_avg_ms": 0.0929,
+  "render_max_ms": 0.1366,
+  "aggregation_check": "OK",
+  "check_details": "total=50 types=50 buckets=50 overflow=0"
+}

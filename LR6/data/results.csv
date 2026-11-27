@@ -1,0 +1,10 @@
+experiment,case,student_id,seed,rate_hz,run,duration_ms,bucket_ms,total,timer,x11,peak_bucket,actual_timer_hz,message_rate_hz,dispatch_avg_ms,dispatch_max_ms,jitter_avg_ms,jitter_max_ms,render_avg_ms,render_max_ms,overflow,audit,check,exit_code,json,buckets,log
+timer_rate,rate=10,103,10991,10,1,5000.098,100,50,50,0,1,10.000,10.000,0.0005,0.0010,0.0158,0.0592,0.0929,0.1366,0,50,OK,0,data/raw/rate10_run1.json,data/raw/rate10_run1-buckets.csv,data/raw/rate10_run1.log
+timer_rate,rate=10,103,10991,10,2,5000.081,100,50,50,0,1,10.000,10.000,0.0005,0.0009,0.0135,0.0490,0.1079,0.1795,0,50,OK,0,data/raw/rate10_run2.json,data/raw/rate10_run2-buckets.csv,data/raw/rate10_run2.log
+timer_rate,rate=10,103,10991,10,3,5000.054,100,50,50,0,1,10.000,10.000,0.0002,0.0005,0.0112,0.0487,0.0655,0.1401,0,50,OK,0,data/raw/rate10_run3.json,data/raw/rate10_run3-buckets.csv,data/raw/rate10_run3.log
+timer_rate,rate=50,103,10991,50,1,5000.087,100,250,250,0,5,49.999,49.999,0.0005,0.0104,0.0228,1.2479,0.0837,0.1396,0,250,OK,0,data/raw/rate50_run1.json,data/raw/rate50_run1-buckets.csv,data/raw/rate50_run1.log
+timer_rate,rate=50,103,10991,50,2,5000.086,100,250,250,0,5,49.999,49.999,0.0005,0.0103,0.0147,0.1416,0.1064,0.1771,0,250,OK,0,data/raw/rate50_run2.json,data/raw/rate50_run2-buckets.csv,data/raw/rate50_run2.log
+timer_rate,rate=50,103,10991,50,3,5000.068,100,250,250,0,5,49.999,49.999,0.0005,0.0013,0.0153,0.0795,0.1021,0.1474,0,250,OK,0,data/raw/rate50_run3.json,data/raw/rate50_run3-buckets.csv,data/raw/rate50_run3.log
+timer_rate,rate=100,103,10991,100,1,5000.125,100,500,500,0,10,99.998,99.998,0.0003,0.0011,0.0132,0.1052,0.1116,0.2819,0,500,OK,0,data/raw/rate100_run1.json,data/raw/rate100_run1-buckets.csv,data/raw/rate100_run1.log
+timer_rate,rate=100,103,10991,100,2,5000.099,100,500,500,0,10,99.998,99.998,0.0004,0.0020,0.0138,0.0830,0.1050,0.1849,0,500,OK,0,data/raw/rate100_run2.json,data/raw/rate100_run2-buckets.csv,data/raw/rate100_run2.log
+timer_rate,rate=100,103,10991,100,3,5000.090,100,500,500,0,10,99.998,99.998,0.0005,0.0017,0.0160,0.0873,0.1106,0.2252,0,500,OK,0,data/raw/rate100_run3.json,data/raw/rate100_run3-buckets.csv,data/raw/rate100_run3.log

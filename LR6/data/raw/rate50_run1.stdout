@@ -1,0 +1,2 @@
+SUMMARY rate_hz=50 duration_ms=5000.087 bucket_ms=100 total=250 timer=250 x11=0 peak_bucket=5 actual_timer_hz=49.999 dispatch_avg_ms=0.0005 dispatch_max_ms=0.0104 jitter_avg_ms=0.0228 jitter_max_ms=1.2479 render_avg_ms=0.0837 render_max_ms=0.1396 overflow=0 audit=250 check=OK json=/home/mizentui/bsuir/OEaSP/LR6/data/raw/rate50_run1.json
+TYPE Timer 250
