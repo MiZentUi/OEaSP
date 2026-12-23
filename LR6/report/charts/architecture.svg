@@ -1,0 +1,168 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="780" viewBox="0 0 1080 780"
+    font-family="DejaVu Sans, Arial, sans-serif">
+    <defs>
+        <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7"
+            orient="auto-start-reverse">
+            <path d="M 0 0 L 10 5 L 0 10 z" fill="#1F2933" />
+        </marker>
+        <marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7"
+            markerHeight="7" orient="auto-start-reverse">
+            <path d="M 0 0 L 10 5 L 0 10 z" fill="#1A4F8B" />
+        </marker>
+    </defs>
+    <rect width="1080" height="780" fill="#FFFFFF" />
+    <text x="540.0" y="34" font-size="19" font-weight="bold" fill="#1F2933" text-anchor="middle">Архитектура
+        приложения LR6</text>
+    <text x="540.0" y="60" font-size="13" fill="#52606D" text-anchor="middle">Учебный аналог
+        WH_GETMESSAGE: сообщение проходит перехват до обработки</text>
+    <rect x="60" y="86" width="230" height="86" rx="10" fill="#E3F2E8" stroke="#17643A"
+        stroke-width="1.6" />
+    <text x="175.0" y="113.0" font-size="16" font-weight="bold" fill="#17643A" text-anchor="middle">main.c</text>
+    <text x="78.0" y="137.0" font-size="13" font-weight="normal" fill="#1F2933" text-anchor="start">разбор
+        аргументов</text>
+    <text x="78.0" y="158.0" font-size="13" font-weight="normal" fill="#1F2933" text-anchor="start">запуск
+        app_execute</text>
+    <rect x="330" y="86" width="280" height="86" rx="10" fill="#E3F2E8" stroke="#17643A"
+        stroke-width="1.6" />
+    <text x="470.0" y="113.0" font-size="16" font-weight="bold" fill="#17643A" text-anchor="middle">cli.c
+        / app_options_t</text>
+    <text x="348.0" y="137.0" font-size="13" font-weight="normal" fill="#1F2933" text-anchor="start">режимы,
+        частоты, пути</text>
+    <text x="348.0" y="158.0" font-size="13" font-weight="normal" fill="#1F2933" text-anchor="start">проверка
+        диапазонов</text>
+    <rect x="750" y="86" width="270" height="86" rx="10" fill="#F1F3F5" stroke="#52606D"
+        stroke-width="1.6" />
+    <text x="885.0" y="113.0" font-size="16" font-weight="bold" fill="#52606D" text-anchor="middle">README
+        / scripts</text>
+    <text x="768.0" y="137.0" font-size="13" font-weight="normal" fill="#1F2933" text-anchor="start">сборка,
+        запуск</text>
+    <text x="768.0" y="158.0" font-size="13" font-weight="normal" fill="#1F2933" text-anchor="start">эксперименты
+        и графики</text>
+    <line x1="290.0" y1="129.0" x2="328.0" y2="129.0" stroke="#17643A" stroke-width="1.8"
+        marker-end="url(#arrow)" />
+    <line x1="610.0" y1="129.0" x2="748.0" y2="129.0" stroke="#52606D" stroke-width="1.4"
+        stroke-dasharray="5 5" marker-end="url(#arrow)" />
+    <rect x="60" y="196" width="960" height="142" rx="10" fill="#E4EEF8" stroke="#1A4F8B"
+        stroke-width="1.6" />
+    <text x="540.0" y="222.0" font-size="16" font-weight="bold" fill="#1A4F8B" text-anchor="middle">app.c
+        — цикл приложения</text>
+    <rect x="82" y="238" width="290" height="82" rx="10" fill="#FFFFFF" stroke="#1A4F8B"
+        stroke-width="1.6" />
+    <text x="227.0" y="265.0" font-size="14" font-weight="bold" fill="#1A4F8B" text-anchor="middle">app_loop</text>
+    <text x="100.0" y="289.0" font-size="13" font-weight="normal" fill="#1F2933" text-anchor="start">queue_next(100
+        мс)</text>
+    <text x="100.0" y="310.0" font-size="13" font-weight="normal" fill="#1F2933" text-anchor="start">диспетчеризация
+        и quit</text>
+    <rect x="395" y="238" width="290" height="82" rx="10" fill="#FFFFFF" stroke="#1A4F8B"
+        stroke-width="1.6" />
+    <text x="540.0" y="265.0" font-size="14" font-weight="bold" fill="#1A4F8B" text-anchor="middle">app_monitor_start
+        / stop</text>
+    <text x="413.0" y="289.0" font-size="13" font-weight="normal" fill="#1F2933" text-anchor="start">arm/disarm
+        timerfd</text>
+    <text x="413.0" y="310.0" font-size="13" font-weight="normal" fill="#1F2933" text-anchor="start">stats_check,
+        save</text>
+    <rect x="708" y="238" width="290" height="82" rx="10" fill="#FFFFFF" stroke="#1A4F8B"
+        stroke-width="1.6" />
+    <text x="853.0" y="265.0" font-size="14" font-weight="bold" fill="#1A4F8B" text-anchor="middle">app_update_ui</text>
+    <text x="726.0" y="289.0" font-size="13" font-weight="normal" fill="#1F2933" text-anchor="start">снимок
+        каждые 100 мс</text>
+    <text x="726.0" y="310.0" font-size="13" font-weight="normal" fill="#1F2933" text-anchor="start">render
+        timing</text>
+    <rect x="60" y="370" width="300" height="128" rx="10" fill="#FBEADB" stroke="#9A4A00"
+        stroke-width="1.6" />
+    <text x="210.0" y="397.0" font-size="16" font-weight="bold" fill="#9A4A00" text-anchor="middle">message_queue.c</text>
+    <text x="78.0" y="421.0" font-size="13" font-weight="normal" fill="#1F2933" text-anchor="start">poll(X11
+        fd, timerfd)</text>
+    <text x="78.0" y="442.0" font-size="13" font-weight="normal" fill="#1F2933" text-anchor="start">XPending
+        / XNextEvent</text>
+    <text x="78.0" y="463.0" font-size="13" font-weight="normal" fill="#1F2933" text-anchor="start">timerfd
+        read -&gt; pending_ticks</text>
+    <text x="78.0" y="484.0" font-size="13" font-weight="normal" fill="#1F2933" text-anchor="start">message_t
+        + received_ns</text>
+    <rect x="390" y="370" width="300" height="128" rx="10" fill="#E3F2E8" stroke="#17643A"
+        stroke-width="1.6" />
+    <text x="540.0" y="397.0" font-size="16" font-weight="bold" fill="#17643A" text-anchor="middle">hook.c</text>
+    <text x="408.0" y="421.0" font-size="13" font-weight="normal" fill="#1F2933" text-anchor="start">hook_install
+        / remove</text>
+    <text x="408.0" y="442.0" font-size="13" font-weight="normal" fill="#1F2933" text-anchor="start">hook_dispatch</text>
+    <text x="408.0" y="463.0" font-size="13" font-weight="normal" fill="#1F2933" text-anchor="start">hook_call_next</text>
+    <text x="408.0" y="484.0" font-size="13" font-weight="normal" fill="#1F2933" text-anchor="start">порядок:
+        stats -&gt; audit</text>
+    <rect x="720" y="370" width="300" height="128" rx="10" fill="#E4EEF8" stroke="#1A4F8B"
+        stroke-width="1.6" />
+    <text x="870.0" y="397.0" font-size="16" font-weight="bold" fill="#1A4F8B" text-anchor="middle">ui.c</text>
+    <text x="738.0" y="421.0" font-size="13" font-weight="normal" fill="#1F2933" text-anchor="start">XCreateWindow:
+        920x620</text>
+    <text x="738.0" y="442.0" font-size="13" font-weight="normal" fill="#1F2933" text-anchor="start">6
+        кнопок: Start/Stop/Reset</text>
+    <text x="738.0" y="463.0" font-size="13" font-weight="normal" fill="#1F2933" text-anchor="start">10/50/100
+        Hz</text>
+    <text x="738.0" y="484.0" font-size="13" font-weight="normal" fill="#1F2933" text-anchor="start">текст
+        + гистограмма</text>
+    <rect x="60" y="548" width="300" height="128" rx="10" fill="#F1F3F5" stroke="#52606D"
+        stroke-width="1.6" />
+    <text x="210.0" y="575.0" font-size="16" font-weight="bold" fill="#52606D" text-anchor="middle">X11
+        + timerfd</text>
+    <text x="78.0" y="599.0" font-size="13" font-weight="normal" fill="#1F2933" text-anchor="start">очередь
+        событий X-сервера</text>
+    <text x="78.0" y="620.0" font-size="13" font-weight="normal" fill="#1F2933" text-anchor="start">периодический
+        таймер</text>
+    <text x="78.0" y="641.0" font-size="13" font-weight="normal" fill="#1F2933" text-anchor="start">CLOCK_MONOTONIC</text>
+    <text x="78.0" y="662.0" font-size="13" font-weight="normal" fill="#1F2933" text-anchor="start">только
+        своя очередь</text>
+    <rect x="390" y="548" width="300" height="128" rx="10" fill="#FBEADB" stroke="#9A4A00"
+        stroke-width="1.6" />
+    <text x="540.0" y="575.0" font-size="16" font-weight="bold" fill="#9A4A00" text-anchor="middle">stats.c</text>
+    <text x="408.0" y="599.0" font-size="13" font-weight="normal" fill="#1F2933" text-anchor="start">type_totals[64]</text>
+    <text x="408.0" y="620.0" font-size="13" font-weight="normal" fill="#1F2933" text-anchor="start">buckets[]
+        + bucket_types[]</text>
+    <text x="408.0" y="641.0" font-size="13" font-weight="normal" fill="#1F2933" text-anchor="start">dispatch
+        / jitter / render</text>
+    <text x="408.0" y="662.0" font-size="13" font-weight="normal" fill="#1F2933" text-anchor="start">stats_check,
+        JSON, CSV</text>
+    <rect x="720" y="548" width="300" height="128" rx="10" fill="#F1F3F5" stroke="#52606D"
+        stroke-width="1.6" />
+    <text x="870.0" y="575.0" font-size="16" font-weight="bold" fill="#52606D" text-anchor="middle">logging.c</text>
+    <text x="738.0" y="599.0" font-size="13" font-weight="normal" fill="#1F2933" text-anchor="start">[время]
+        ТИП key=value</text>
+    <text x="738.0" y="620.0" font-size="13" font-weight="normal" fill="#1F2933" text-anchor="start">APP_START
+        / MONITOR_STOP</text>
+    <text x="738.0" y="641.0" font-size="13" font-weight="normal" fill="#1F2933" text-anchor="start">ошибки
+        в stderr</text>
+    <text x="738.0" y="662.0" font-size="13" font-weight="normal" fill="#1F2933" text-anchor="start">файл
+        + stdout</text>
+    <line x1="540.0" y1="172.0" x2="540.0" y2="196.0" stroke="#1A4F8B" stroke-width="1.8"
+        marker-end="url(#arrow-blue)" />
+    <line x1="225.0" y1="320.0" x2="225.0" y2="370.0" stroke="#1A4F8B" stroke-width="1.8"
+        marker-end="url(#arrow-blue)" />
+    <line x1="853.0" y1="320.0" x2="853.0" y2="370.0" stroke="#1A4F8B" stroke-width="1.8"
+        marker-end="url(#arrow-blue)" />
+    <line x1="360.0" y1="424.0" x2="388.0" y2="424.0" stroke="#9A4A00" stroke-width="1.8"
+        marker-end="url(#arrow)" />
+    <line x1="540.0" y1="498.0" x2="540.0" y2="548.0" stroke="#17643A" stroke-width="1.8"
+        marker-end="url(#arrow)" />
+    <line x1="700.0" y1="370.0" x2="700.0" y2="338.0" stroke="#17643A" stroke-width="1.4"
+        stroke-dasharray="4 4" marker-end="url(#arrow)" />
+    <line x1="930.0" y1="370.0" x2="930.0" y2="338.0" stroke="#1A4F8B" stroke-width="1.4"
+        stroke-dasharray="4 4" marker-end="url(#arrow-blue)" />
+    <line x1="190.0" y1="498.0" x2="190.0" y2="548.0" stroke="#9A4A00" stroke-width="1.6"
+        marker-end="url(#arrow)" />
+    <line x1="230.0" y1="548.0" x2="230.0" y2="498.0" stroke="#9A4A00" stroke-width="1.6"
+        marker-end="url(#arrow)" />
+    <path d="M 1020.0 267.0 L 1052.0 267.0 L 1052.0 612.0 L 1020.0 612.0" fill="none"
+        stroke="#52606D" stroke-width="1.4" stroke-dasharray="5 5" marker-end="url(#arrow)" />
+    <text x="178.0" y="524.0" font-size="10" font-weight="normal" fill="#9A4A00" text-anchor="end">poll</text>
+    <text x="242.0" y="524.0" font-size="10" font-weight="normal" fill="#9A4A00" text-anchor="start">данные</text>
+    <text x="548.0" y="526.0" font-size="11.5" font-weight="normal" fill="#17643A"
+        text-anchor="start">stats_record_message
+    </text>
+    <text x="710.0" y="354.0" font-size="11.5" font-weight="normal" fill="#17643A"
+        text-anchor="start">возврат message
+    </text>
+    <text x="940.0" y="354.0" font-size="11.5" font-weight="normal" fill="#1A4F8B"
+        text-anchor="start">возврат
+    </text>
+    <text x="1044" y="470" font-size="11.5" fill="#52606D" text-anchor="middle"
+        transform="rotate(-90 1044 470)">журнал
+    </text>
+</svg>
